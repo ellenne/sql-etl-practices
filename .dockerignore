@@ -1,0 +1,38 @@
+# Docker ignore file - prevents unnecessary files from being copied into Docker context
+# This ensures only necessary files are mounted, following Docker best practices
+
+# Documentation and markdown files
+*.md
+!README.md
+
+# Temporary files
+*.tmp
+*.log
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+
+# Git
+.git/
+.gitignore
+
+# Python cache (if any)
+__pycache__/
+*.pyc
+
+# PowerShell scripts (run on host, not in container)
+*.ps1
+
+# Shell scripts (run on host, not in container)
+*.sh
+
+# Only mount what's needed: CSV files and SQL scripts
+
